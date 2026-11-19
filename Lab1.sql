@@ -1,0 +1,18 @@
+-- DROP DATABASE bankingdb;
+
+CREATE DATABASE bankingdb;
+
+USE bankingdb;
+
+CREATE TABLE EMPLOYEE(
+    EMPID VARCHAR(50),
+    FIRST_NAME VARCHAR(50),
+    LAST_NAME VARCHAR(50),
+    SALARY INT(40),
+    LOCATION VARCHAR(40),
+    DESIGNATION VARCHAR(40)
+);
+
+-- structure of TABLE
+DESCRIBE employee;
+
