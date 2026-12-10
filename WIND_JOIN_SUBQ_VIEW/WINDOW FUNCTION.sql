@@ -556,8 +556,27 @@ Select *from accounts;
 Select Accounttype,Sum(balance) from accounts group by accounttype having Sum(Balance)>45000;
 select Count(accountid) as "No.ofaccounts" from accounts;
 
+use account;
+
+Select fiscal_year,Sum(Sales) from sales group by fiscal-year order by  fiscal_year;
+
+Insert into sales Values("Johan",2019,600);
+
+Select *from loans;
+
+## JOINS
+
+-- 1) INNER JOINS
+
+Select *from transactions;
+
+Select A.*,T.*
+from Accounts A
+INNER JOIN Transactions T
+ON A.Accountid=T.Accountid;
 
 
+Select fiscal_year,sales_employee,sale,Row_Number() over(order by sale) from sales;
 
 
 
